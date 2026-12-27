@@ -1,0 +1,6 @@
+/build/
+*.log
+*.p12
+*.jks
+*.pass
+*.apk
